@@ -1,4 +1,9 @@
 # Nonparametric inference in R and SPSS
+
+**R · SPSS · Repeated measures**  |  Dots show the median and bars span the middle 50% of observations. The same 31 participants contributed to all three periods.
+
+![Medians of 6, 5 and 4 events per two weeks. Interquartile ranges overlap.](results.png)
+
 Eight research questions across three study designs. [Full Turkish report](report.pdf) · [31 SPSS tables with bookmarks](SPSS-tables.pdf) · [R figures and console output by group](R-outputs.zip)
 
 | Questions | Data and design | Original source | SPSS tables |
